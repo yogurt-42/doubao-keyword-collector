@@ -1,3 +1,14 @@
+> [!WARNING]
+> ## 该项目已停止维护
+>
+> 2026-12-14 实测**仍然可用**，但功能已经轻量化迁移到浏览器扩展版本：
+>
+> **➡️ https://github.com/yogurt-42/ai-citation-collector**
+>
+> 迁移的原因：这套桌面端要独立浏览器 + Python 环境 + 本地 SQLite，重。新版只需要一个 Chrome / Edge 扩展，装完即用，数据留在扩展本地；采集和引用匹配拆成两个扩展，**用不上的功能不用装**。旧版仍在，但不再加功能、不再修兼容问题。
+
+---
+
 # 豆包关键词资料采集器 v1.1.0
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
